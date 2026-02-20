@@ -28,4 +28,3 @@ install.packages(c("ggplot2", "dplyr"))
 
 Consulter une présentation détaillée de ce projet avec des exemples 
 [ici](https://boundless-door-5b0.notion.site/Mini-Projet-Daamache-Achouak-et-Houari-Sara-2b65d9d009a181d1a0dfd0d0b80dcffe)
-
